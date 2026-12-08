@@ -1,0 +1,6 @@
+{
+  "name": "Olivet Tutors Academy Management",
+  "description": "Mobile-first Academy Management System for Olivet Tutors, Salisbury Park, Pune — managing music & academic students, courses, batches, fees, payments, attendance, timetable, and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
